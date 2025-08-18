@@ -49,6 +49,29 @@
 
 #### AWS CloudWatch Logs
 
+- CloudWatch farklı kaynaklardan loglar toplar.
+- Loglar ortaya çıktığı kaynakta neler olup bittiğini anlatmak amacıyla oluşturulan dosyalardır, bu dosyalara bakarak nelerin gerçekleştiğini anlayabiliriz. Bir problem meydana gelmesi durumunda problemin nedenini log dosyalarından inceleyerek kolaylıkla erişebiliriz.
+- **Log Kaynakları:**
+	- Elastic Beanstalk: Uygulamalardan alınan loglar
+	- ECS: Container'lar üzerinden alınan loglar
+	- AWS Lambda: Lambda fonksiyonlarından alınan loglar
+	- CloudTrail based on filter
+	- CloudWatch log agents: EC2 instance'ları veya on-premise server'lar üzerine kurulan agentlar yardımı ile alınan loglar
+	- Route 53: DNS query logları
+
+
+- Loglar için gerçek zamanlı izlemeyi sağlar.
+- CloudWatch loglarının tutulma süresi ayarlanabilir.
+
+---
+
+### CloudWatch Logs for EC2
+
+- Varsayılan olarak EC2 instancelarından loglar toplanmaz, EC2 instance'larına CloudWatch Log Agent'ları kurulması gerekir.
+- Kurulan bu agent'lar ile birlikte loglar toplanabilir.
+- Bu agent hem EC2 instance'a hem de on-premise sunuculara kurulabilir.
+- Gerekli IAM Permission veya Rolleri verilmiş olması gerekir.
+
 
 
 
